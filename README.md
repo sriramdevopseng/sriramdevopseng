@@ -1,46 +1,57 @@
-# Hi, I'm Sriram 👋
+# SRIRAM | CLOUD & DEVOPS ENGINEER
 
-### Junior DevOps Engineer | AWS Cloud | Automation | CI/CD
+**AWS Cloud | DevOps Automation | CI/CD | Infrastructure as Code | Linux**
 
-I am a Junior DevOps Engineer passionate about building reliable infrastructure, automating deployments and improving application delivery through modern DevOps practices.
+I build and automate cloud infrastructure, streamline deployment workflows, and develop reliable DevOps solutions using modern cloud-native technologies.
 
-## 🚀 Technical Skills
-
-- **Cloud:** AWS
-- **Operating Systems:** Linux
-- **Scripting:** Bash
-- **Version Control:** Git & GitHub
-- **Containers:** Docker
-- **CI/CD:** Jenkins, GitHub Actions
-- **Infrastructure as Code:** Terraform
-- **Monitoring:** Prometheus, Grafana
-
-## 💻 Featured Projects
-
-### 1. Server Health Monitoring Pro
-Automated Linux server health monitoring and alerting using Bash, Docker, Prometheus and Grafana.
-
-[View Project](https://github.com/sriramdevopseng/server-health-monitoring)
-
-### 2. AWS Infrastructure Automation
-Building cloud infrastructure automation using AWS and Terraform.
-
-### 3. CI/CD Automation
-Exploring automated application build and deployment using Jenkins, Docker and GitHub Actions.
-
-## 🎯 Current Focus
-
-- AWS Cloud Infrastructure
-- CI/CD Pipeline Automation
-- Infrastructure as Code
-- Containerisation
-- Monitoring and Observability
-
-## 🤝 Connect With Me
-
-- GitHub: https://github.com/sriramdevopseng
-- LinkedIn: [Add your LinkedIn profile URL]
+My focus is on infrastructure automation, containerisation, continuous integration and delivery, and monitoring systems.
 
 ---
 
-**Building, Automating and Improving with DevOps.**
+## TECHNICAL EXPERTISE
+
+| Domain | Technologies |
+|---|---|
+| Cloud Platform | AWS |
+| Operating Systems | Linux |
+| Scripting | Bash |
+| Version Control | Git, GitHub |
+| Containerisation | Docker, Docker Compose |
+| CI/CD | Jenkins, GitHub Actions |
+| Infrastructure as Code | Terraform |
+| Monitoring | Prometheus, Grafana |
+
+---
+
+## FEATURED ENGINEERING PROJECT
+
+### Server Health Monitoring Pro
+
+**Automated Infrastructure Monitoring & Alerting System**
+
+A DevOps project focused on monitoring Linux server health, automating operational tasks, and visualising infrastructure metrics.
+
+**Technology Stack:** Bash, Docker, Node.js, GitHub Actions, Prometheus, Grafana
+
+[Explore Project Repository](https://github.com/sriramdevopseng/server-health-monitoring)
+
+---
+
+## ENGINEERING FOCUS
+
+- Cloud Infrastructure Management
+- CI/CD Pipeline Automation
+- Infrastructure as Code
+- Containerisation and Deployment
+- Linux Administration
+- Infrastructure Monitoring and Observability
+- Automation and Operational Reliability
+
+---
+
+## GITHUB PORTFOLIO
+
+Explore my repositories to see my hands-on engineering work, automation scripts, infrastructure configurations and DevOps implementations.
+
+**GitHub:** https://github.com/sriramdevopseng
+*Automate. Deploy. Monitor. Improve.*
